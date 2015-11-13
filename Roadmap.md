@@ -1,6 +1,4 @@
-Welcome to the 3d-maze wiki!
-
-For the beginning we have only a Roadmap:
+# Roadmap
 
 DONE
 
