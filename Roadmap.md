@@ -1,4 +1,5 @@
-# Roadmap
+For the beginning we have only a Roadmap, so you can get a fast look
+on what is already implemented and what needs to be done next.
 
 DONE
 
